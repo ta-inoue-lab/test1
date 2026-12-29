@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>HubSpot × kintone 連携ソリューション</title>
+<title>HubSpot × kintone 連携</title>
+<meta name="claude:search" content="HubSpotとkintoneの連携支援を紹介するサービスページ。連携の概要、5つのメリット、活用できるデータ、できること、活用シーンを紹介し、サービス相談フォームへ案内する。白地にネイビーとオレンジ、ベージュの配色のランディングページ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -42,11 +43,12 @@ a{color:inherit;text-decoration:none}
 .ttl-page.in-common-visual{font-size:2rem;font-weight:700;color:var(--dm-navy);background:var(--dm-bg-light);padding:6px 16px;line-height:1.4;text-align:center}
 
 /* ---------- lead ---------- */
-.sect-hk-lead__catch{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.5;margin-bottom:16px}
+.sect-hk-lead__catch{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.6;letter-spacing:.04em;margin-bottom:16px}
+.sect-hk-lead__catch span,.btn-link2service span{display:inline-block}
 .sect-hk-lead__text{font-size:1.6rem;line-height:1.8}
 
 /* ---------- section title ---------- */
-.ttl-section{font-size:2rem;font-weight:700;color:var(--dm-navy);text-align:center;margin-bottom:40px;line-height:1.6}
+.ttl-section{font-size:2rem;font-weight:700;color:var(--dm-navy);text-align:center;margin-bottom:40px;line-height:1.6;letter-spacing:.06em}
 .ttl-section span{padding-bottom:2px;border-bottom:solid 4px var(--dm-gold)}
 .ttl-section .with-line-hubspot{border-color:var(--dm-hubspot)}
 .ttl-section .with-line-blue{border-color:var(--dm-blue-light)}
@@ -56,13 +58,16 @@ a{color:inherit;text-decoration:none}
 .sect-hk-about__text{max-width:740px;margin:0 auto 40px;font-size:1.4rem;line-height:1.8}
 .sect-hk-about__text p + p{margin-top:8px}
 
-.list-system{display:grid;grid-template-columns:1fr;gap:24px;position:relative}
-.list-system__link{display:flex;justify-content:center;align-items:center}
-.list-system__link-icon{width:64px;height:64px;border-radius:64px;background:var(--dm-white);border:solid 2px var(--dm-navy);display:flex;align-items:center;justify-content:center}
+.list-system{display:grid;grid-template-columns:1fr;gap:0;position:relative}
+.list-system__link{display:flex;justify-content:center;align-items:center;height:112px;position:relative}
+.list-system__link::before{content:"";position:absolute;top:8px;bottom:8px;left:50%;margin-left:-2px;border-left:solid 4px var(--dm-cream)}
+.list-system__link-icon{position:relative;width:64px;height:64px;border-radius:64px;background:var(--dm-white);border:solid 4px var(--dm-beige);display:flex;align-items:center;justify-content:center}
 .list-system__link-icon svg{width:32px;height:32px}
 .card-system{background:var(--dm-white);box-shadow:var(--dm-shadow-card);border-radius:var(--dm-radius);border-top:solid 6px var(--dm-hubspot);padding:24px}
 .card-system.is-kintone{border-top-color:var(--dm-gold)}
-.card-system__ttl{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.4;margin-bottom:8px}
+.card-system__logo{display:flex;align-items:center;justify-content:center;min-height:96px;padding:16px;margin-bottom:24px;background:var(--dm-white);border:solid 1px var(--dm-gray-light);border-radius:var(--dm-radius);font-size:2.4rem;font-weight:700;color:var(--dm-navy);line-height:1.4}
+.card-system__logo img{width:100%;max-width:180px;height:auto}
+.card-system__ttl{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.4;letter-spacing:.04em;margin-bottom:8px}
 .card-system__sub{font-size:1.4rem;font-weight:700;color:var(--dm-orange);line-height:1.5;margin-bottom:16px}
 .card-system__text{font-size:1.4rem;line-height:1.8;margin-bottom:24px}
 .card-system__label{font-size:1.4rem;font-weight:700;color:var(--dm-navy);padding:8px 0;margin-bottom:12px;border-top:dotted 2px var(--dm-navy);border-bottom:dotted 2px var(--dm-navy)}
@@ -76,17 +81,21 @@ a{color:inherit;text-decoration:none}
 .arrow-down{position:relative;height:60px}
 .arrow-down::after{content:"";position:absolute;left:0;right:0;top:12px;margin:auto;width:18px;height:18px;border-top:solid 5px var(--dm-navy);border-left:solid 5px var(--dm-navy);transform:rotate(225deg)}
 
-.box-merit{background:var(--dm-cream);border-radius:var(--dm-radius);padding:40px 24px;margin-bottom:40px}
-.ttl-sub{font-size:1.8rem;font-weight:700;color:var(--dm-navy);text-align:center;margin-bottom:24px;line-height:1.4}
-.list-merit{display:flex;flex-wrap:wrap;justify-content:center;row-gap:24px}
-.list-merit li{width:50%;padding:0 8px;text-align:center}
-.list-merit__icon{width:80px;height:80px;border-radius:80px;background:var(--dm-white);margin:0 auto 12px;display:flex;align-items:center;justify-content:center}
-.list-merit__icon svg{width:40px;height:40px}
-.list-merit__text{font-size:1.4rem;font-weight:700;color:var(--dm-navy);line-height:1.5}
+/* ---------- merit：帯に乗る丸アイコン ---------- */
+.box-merit{padding:24px 0 0;margin-bottom:80px;overflow:hidden}
+.ttl-sub{font-size:2rem;font-weight:700;color:var(--dm-navy);text-align:center;margin-bottom:32px;line-height:1.4;letter-spacing:.06em}
+.list-merit{display:flex;flex-wrap:wrap;justify-content:center;row-gap:32px;position:relative}
+.list-merit li{width:50%;display:flex;flex-direction:column;align-items:center;gap:16px;position:relative}
+.list-merit li::before{content:"";position:absolute;top:32px;left:0;right:0;height:56px;background:var(--dm-cream)}
+.list-merit li:last-child::before{left:-50%;right:-50%}
+.list-merit__icon{position:relative;width:120px;height:120px;flex:none;border-radius:50%;background:var(--dm-white);border:solid 4px var(--dm-beige);display:flex;align-items:center;justify-content:center}
+.list-merit__icon svg{width:60px;height:60px;overflow:visible}
+.list-merit__text{font-size:1.6rem;font-weight:700;color:var(--dm-navy);line-height:1.7;letter-spacing:.06em;text-align:center}
+.list-merit__text span{display:block}
 
 .list-data{display:grid;grid-template-columns:1fr;gap:24px}
-.card-data{background:var(--dm-bg-light);border-radius:var(--dm-radius-sm);box-shadow:var(--dm-shadow-card);padding:24px}
-.card-data__ttl{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.4;padding-bottom:8px;margin-bottom:16px;border-bottom:solid 1px var(--dm-navy);display:flex;align-items:center;gap:12px}
+.card-data{background:var(--dm-white);border:solid 4px var(--dm-beige);border-radius:var(--dm-radius);padding:24px}
+.card-data__ttl{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.4;letter-spacing:.04em;padding-bottom:8px;margin-bottom:16px;border-bottom:solid 1px var(--dm-navy);display:flex;align-items:center;gap:12px}
 .card-data__ttl::before{content:"";width:12px;height:12px;flex:none;background:var(--dm-orange);border-radius:var(--dm-radius-xs);transform:rotate(45deg)}
 .list-with-dot li{position:relative;padding-left:.8em;font-size:1.4rem;line-height:1.5}
 .list-with-dot li + li{margin-top:.4em}
@@ -97,7 +106,7 @@ a{color:inherit;text-decoration:none}
 .list-flow li + li{margin-top:24px}
 .list-flow .title-container{padding:8px 0;margin-bottom:12px;border-bottom:dotted 2px var(--dm-navy);display:flex;align-items:center}
 .list-flow .no-flow{font-size:3.2rem;line-height:1;font-weight:700;color:var(--dm-gold);margin-right:8px;flex:none}
-.list-flow .ttl-flow{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.4}
+.list-flow .ttl-flow{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.5;letter-spacing:.04em}
 .list-flow .text-flow{font-size:1.4rem;line-height:1.8}
 
 /* ---------- scenes ---------- */
@@ -107,7 +116,7 @@ a{color:inherit;text-decoration:none}
 .card-scene__dir{display:inline-block;font-size:1.2rem;font-weight:700;line-height:1.5;padding:2px 8px;border-radius:var(--dm-radius-xs);color:var(--dm-white);background:var(--dm-hubspot);margin-bottom:12px}
 .card-scene__dir.is-to-hubspot{background:var(--dm-navy)}
 .card-scene__dir.is-both{background:var(--dm-white);color:var(--dm-navy);box-shadow:inset 0 0 0 1px var(--dm-navy)}
-.card-scene__ttl{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.4;margin-bottom:12px}
+.card-scene__ttl{font-size:1.8rem;font-weight:700;color:var(--dm-navy);line-height:1.5;letter-spacing:.04em;margin-bottom:12px}
 .card-scene__text{font-size:1.4rem;line-height:1.8}
 
 /* ---------- CTA ---------- */
@@ -125,29 +134,30 @@ a{color:inherit;text-decoration:none}
   .s-mb-section{margin-bottom:120px}
   .common-visual-container{height:220px;margin-bottom:40px;background-size:auto 220px}
   .ttl-page.in-common-visual{font-size:3.2rem;padding:12px 24px}
-  .sect-hk-lead{text-align:center}
   .sect-hk-lead__catch{font-size:2.4rem;margin-bottom:24px}
   .sect-hk-lead__text{font-size:1.8rem}
   .ttl-section{font-size:2.4rem;margin-bottom:60px}
   .ttl-section span{border-bottom-width:6px;padding-bottom:4px}
 
-  .sect-hk-about__text{font-size:1.6rem;margin-bottom:60px;text-align:center}
-  .list-system{grid-template-columns:1fr 64px 1fr;gap:16px;align-items:stretch}
-  .list-system::before{content:"";position:absolute;left:25%;right:25%;top:50%;border-top:dashed 2px var(--dm-navy);z-index:0}
-  .list-system > *{position:relative;z-index:1}
-  .card-system{padding:40px 32px}
+  .sect-hk-about__text{max-width:840px;font-size:1.6rem;margin-bottom:60px}
+  .card-system{padding:40px;display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:48px}
+  .card-system > *{grid-column:2}
+  .card-system > .card-system__logo{grid-column:1;grid-row:1 / span 5;margin-bottom:0;font-size:3.2rem}
   .card-system__ttl{font-size:2.2rem}
   .card-system__sub{font-size:1.6rem}
   .card-system__text{font-size:1.6rem}
   .list-feature{grid-template-columns:1fr 1fr}
   .arrow-down{height:80px}
   .arrow-down::after{width:20px;height:20px;top:20px}
-  .box-merit{padding:60px 40px;margin-bottom:60px}
+  .box-merit{padding:40px 0 0;margin-bottom:100px}
   .ttl-sub{font-size:2.4rem;margin-bottom:40px}
-  .list-merit li{width:20%}
-  .list-merit__icon{width:100px;height:100px;border-radius:100px;margin-bottom:16px}
-  .list-merit__icon svg{width:48px;height:48px}
-  .list-merit__text{font-size:1.6rem}
+  .list-merit{flex-wrap:nowrap}
+  .list-merit::before{content:"";position:absolute;top:40px;left:0;right:0;height:72px;background:var(--dm-cream)}
+  .list-merit li{width:20%;max-width:208px;gap:28px}
+  .list-merit li::before{display:none}
+  .list-merit__icon{width:152px;height:152px}
+  .list-merit__icon svg{width:76px;height:76px}
+  .list-merit__text{font-size:1.8rem}
   .list-data{grid-template-columns:repeat(3,1fr);gap:40px}
   .card-data{padding:32px 24px}
   .card-data__ttl{font-size:2rem}
@@ -180,12 +190,12 @@ a{color:inherit;text-decoration:none}
 <main>
 
   <div class="common-visual-container">
-    <h1 class="ttl-page in-common-visual">HubSpot × kintone 連携ソリューション</h1>
+    <h1 class="ttl-page in-common-visual">HubSpot × kintone 連携</h1>
   </div>
 
   <section class="sect-hk-lead s-mb-section">
     <div class="inner mid-width">
-      <p class="sect-hk-lead__catch">kintoneとHubSpotをつなぎ、顧客接点から社内業務までをもっと効果的に。</p>
+      <p class="sect-hk-lead__catch"><span>kintoneとHubSpotをつなぎ、</span><span>顧客接点から社内業務までを</span><span>もっと効果的に。</span></p>
       <p class="sect-hk-lead__text">HubSpotで得た顧客・商談情報とkintoneの業務データをつなぎ、部門をまたぐ情報共有や業務の自動化を支援します。</p>
     </div>
   </section>
@@ -200,6 +210,8 @@ a{color:inherit;text-decoration:none}
 
       <div class="list-system">
         <article class="card-system">
+          <!-- ロゴ枠：正式なロゴ画像の用意後、テキストを <img src="..." alt="HubSpot"> に差し替え -->
+          <div class="card-system__logo">HubSpot</div>
           <h3 class="card-system__ttl">HubSpotを活用した顧客管理・営業支援</h3>
           <p class="card-system__sub">マーケティング・営業活動の可視化と、顧客接点の強化を実現</p>
           <p class="card-system__text">HubSpotは、Webサイト・フォーム・広告からの顧客獲得から、営業活動・問い合わせ対応までの一元管理が強み。顧客行動の可視化やメール配信、商談管理を通じて、見込み顧客の育成から継続的な顧客対応に活用できます。</p>
@@ -221,6 +233,8 @@ a{color:inherit;text-decoration:none}
         </div>
 
         <article class="card-system is-kintone">
+          <!-- ロゴ枠：サイボウズの使用許諾後、テキストを <img src="..." alt="kintone"> に差し替え -->
+          <div class="card-system__logo">kintone</div>
           <h3 class="card-system__ttl">kintoneを活用した業務管理</h3>
           <p class="card-system__sub">柔軟な業務プロセスの構築と、部門間のスムーズな連携を実現</p>
           <p class="card-system__text">kintoneは、独自業務アプリの作成やプロセス管理（申請・承認）の柔軟性が強み。現場部門や管理部門での案件管理から社内情報共有まで、自社の業務に合わせたシステム構築に活用できます。</p>
@@ -237,40 +251,42 @@ a{color:inherit;text-decoration:none}
       </div>
 
       <div class="arrow-down" aria-hidden="true"></div>
+    </div>
 
-      <div class="box-merit">
+    <div class="box-merit">
         <h3 class="ttl-sub">連携によるメリット</h3>
         <ul class="list-merit">
           <li>
-            <div class="list-merit__icon"><svg viewBox="0 0 48 48"><path d="M6 13h26v-6l10 10-10 10v-6H6z" fill="#213545"/><path d="M42 35H16v6L6 31l10-10v6h26z" fill="#c96335"/></svg></div>
-            <p class="list-merit__text">顧客接点から社内業務までの情報連携</p>
+            <div class="list-merit__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 33L13 14M32 33L51 11M32 33L10 48M32 33L52 52" stroke="#c96335" stroke-width="4"/><circle cx="13" cy="14" r="7" fill="#213545"/><circle cx="51" cy="12" r="8" fill="#213545"/><circle cx="10" cy="48" r="6" fill="#213545"/><circle cx="52" cy="52" r="8" fill="#213545"/><circle cx="32" cy="33" r="11" fill="#213545"/></svg></div>
+            <p class="list-merit__text"><span>顧客接点から</span><span>社内業務までの</span><span>情報連携</span></p>
           </li>
           <li>
-            <div class="list-merit__icon"><svg viewBox="0 0 48 48"><rect x="8" y="6" width="26" height="32" rx="3" fill="#213545"/><rect x="14" y="12" width="14" height="3" fill="#fff"/><rect x="14" y="19" width="14" height="3" fill="#fff"/><rect x="14" y="26" width="9" height="3" fill="#fff"/><circle cx="35" cy="35" r="9" fill="#c96335"/><rect x="30" y="33.5" width="10" height="3" fill="#fff"/></svg></div>
-            <p class="list-merit__text">二重入力・転記作業の削減</p>
+            <div class="list-merit__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M17 9a5 5 0 0 1 10 0v17a4.5 4.5 0 0 1 9 1a4.5 4.5 0 0 1 9 2a4.5 4.5 0 0 1 9 3v12c0 9-6 16-15 16h-7c-6 0-10-3-13-8L8 38a4.7 4.7 0 0 1 8-5l1 1z" fill="#c96335"/><path d="M27 26v9M36 27v8M45 29v7" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="49" cy="50" r="12" fill="#213545" stroke="#fff" stroke-width="3"/><path d="M43 50h12" stroke="#fff" stroke-width="4"/></svg></div>
+            <p class="list-merit__text"><span>二重入力・</span><span>転記作業の</span><span>削減</span></p>
           </li>
           <li>
-            <div class="list-merit__icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="12" r="6" fill="#c96335"/><path d="M14 30a10 10 0 0 1 20 0z" fill="#c96335"/><circle cx="11" cy="24" r="5" fill="#213545"/><path d="M2 40a9 9 0 0 1 18 0z" fill="#213545"/><circle cx="37" cy="24" r="5" fill="#213545"/><path d="M28 40a9 9 0 0 1 18 0z" fill="#213545"/></svg></div>
-            <p class="list-merit__text">営業・現場・管理部門間の情報共有</p>
+            <div class="list-merit__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="12" cy="27" r="7" fill="#213545"/><path d="M0 54v-6a12 12 0 0 1 24 0v6z" fill="#213545"/><circle cx="52" cy="27" r="7" fill="#213545"/><path d="M40 54v-6a12 12 0 0 1 24 0v6z" fill="#213545"/><circle cx="32" cy="18" r="10" fill="#c96335"/><path d="M14 56v-7a18 18 0 0 1 36 0v7z" fill="#c96335" stroke="#fff" stroke-width="3"/></svg></div>
+            <p class="list-merit__text"><span>営業・現場・</span><span>管理部門間の</span><span>情報共有</span></p>
           </li>
           <li>
-            <div class="list-merit__icon"><svg viewBox="0 0 48 48"><rect x="6" y="30" width="8" height="12" rx="1" fill="#213545"/><rect x="18" y="22" width="8" height="20" rx="1" fill="#213545"/><rect x="30" y="14" width="8" height="28" rx="1" fill="#213545"/><path d="M6 20L30 4l-2 6h12v0L36 4z" fill="none"/><path d="M8 18l14-9 6 5 10-8" fill="none" stroke="#c96335" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 3h9v9z" fill="#c96335"/></svg></div>
-            <p class="list-merit__text">既存環境を活かした機能拡張</p>
+            <div class="list-merit__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#213545"><path d="M60 4H40l7 7-9 9 6 6 9-9 7 7z"/><path d="M60 4H40l7 7-9 9 6 6 9-9 7 7z" transform="rotate(90 32 32)"/><path d="M60 4H40l7 7-9 9 6 6 9-9 7 7z" transform="rotate(180 32 32)"/><path d="M60 4H40l7 7-9 9 6 6 9-9 7 7z" transform="rotate(270 32 32)"/></g><circle cx="32" cy="32" r="7" fill="#c96335"/></svg></div>
+            <p class="list-merit__text"><span>既存環境を</span><span>活かした</span><span>機能拡張</span></p>
           </li>
           <li>
-            <div class="list-merit__icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="19" r="12" fill="#c96335"/><rect x="17" y="30" width="14" height="6" rx="1" fill="#c96335"/><rect x="18" y="38" width="12" height="5" rx="2" fill="#213545"/><path d="M20 20l4 4 4-4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <p class="list-merit__text">業務に合わせた柔軟なシステム構築</p>
+            <div class="list-merit__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#213545"><rect x="28.5" y="14" width="7" height="36"/><rect x="28.5" y="14" width="7" height="36" transform="rotate(45 32 32)"/><rect x="28.5" y="14" width="7" height="36" transform="rotate(90 32 32)"/><rect x="28.5" y="14" width="7" height="36" transform="rotate(135 32 32)"/><circle cx="32" cy="32" r="14"/></g><circle cx="32" cy="32" r="6" fill="#fff"/><path d="M5 24.8A28 28 0 0 1 54.1 14.8" fill="none" stroke="#c96335" stroke-width="4"/><path d="M48.5 19.1L59.6 10.5L60 24.5z" fill="#c96335"/><g transform="rotate(180 32 32)"><path d="M5 24.8A28 28 0 0 1 54.1 14.8" fill="none" stroke="#c96335" stroke-width="4"/><path d="M48.5 19.1L59.6 10.5L60 24.5z" fill="#c96335"/></g></svg></div>
+            <p class="list-merit__text"><span>業務に合わせた</span><span>柔軟な</span><span>システム構築</span></p>
           </li>
         </ul>
-      </div>
+    </div>
 
+    <div class="inner">
       <h3 class="ttl-sub">活用できるデータ</h3>
       <div class="list-data">
         <div class="card-data">
           <h4 class="card-data__ttl">顧客・企業情報</h4>
           <ul class="list-with-dot">
-            <li>顧客情報（氏名・連絡先・役職など）</li>
-            <li>企業情報（会社名・企業属性など）</li>
+            <li>顧客情報</li>
+            <li>企業情報</li>
             <li>Webサイトの閲覧履歴</li>
             <li>フォーム送信・問い合わせ情報</li>
           </ul>
@@ -301,23 +317,23 @@ a{color:inherit;text-decoration:none}
       <h2 class="ttl-section"><span class="with-line-gold">HubSpot × kintoneでできること</span></h2>
       <ol class="list-flow">
         <li>
-          <div class="title-container"><span class="no-flow">1.</span><h3 class="ttl-flow">流入経路・顧客情報の連携</h3></div>
+          <div class="title-container"><span class="no-flow">1.</span><h3 class="ttl-flow">流入経路・<br>顧客情報の連携</h3></div>
           <div class="text-container"><p class="text-flow">Webサイト・フォーム・広告やアンケート回答などから獲得した顧客情報をkintoneへスムーズに連携し、二重入力を防ぎながら全社で一元管理します。</p></div>
         </li>
         <li>
-          <div class="title-container"><span class="no-flow">2.</span><h3 class="ttl-flow">セグメント配信・マーケティング連携</h3></div>
+          <div class="title-container"><span class="no-flow">2.</span><h3 class="ttl-flow">セグメント配信・<br>マーケティング連携</h3></div>
           <div class="text-container"><p class="text-flow">HubSpotに蓄積された顧客属性やWeb閲覧履歴、スコアリング情報を活用し、ターゲットに応じた最適なセグメント配信や追客アプローチを実現します。</p></div>
         </li>
         <li>
-          <div class="title-container"><span class="no-flow">3.</span><h3 class="ttl-flow">マーケティング・業務の自動化</h3></div>
+          <div class="title-container"><span class="no-flow">3.</span><h3 class="ttl-flow">マーケティング・<br>業務の自動化</h3></div>
           <div class="text-container"><p class="text-flow">フォーム送信や商談ステータスの変更をトリガーに、HubSpotのワークフローやkintoneのプロセス管理を連動させ、フォローアップやタスク割り当てを自動化します。</p></div>
         </li>
         <li>
-          <div class="title-container"><span class="no-flow">4.</span><h3 class="ttl-flow">1to1対応・双方向の履歴集約</h3></div>
+          <div class="title-container"><span class="no-flow">4.</span><h3 class="ttl-flow">1to1対応・<br>双方向の履歴集約</h3></div>
           <div class="text-container"><p class="text-flow">問い合わせやサポート対応の履歴をHubSpotとkintoneの間で相互同期。営業・現場・カスタマーサポートが同じ最新情報を参照でき、迅速かつ質の高い1to1対応を実現します。</p></div>
         </li>
         <li>
-          <div class="title-container"><span class="no-flow">5.</span><h3 class="ttl-flow">マイページ・外部システム連携</h3></div>
+          <div class="title-container"><span class="no-flow">5.</span><h3 class="ttl-flow">マイページ・<br>外部システム連携</h3></div>
           <div class="text-container"><p class="text-flow">Web会員マイページや外部の業務システムと連携し、会員プロフィールや購買・利用履歴などのデータを相互に同期・活用します。</p></div>
         </li>
       </ol>
@@ -398,7 +414,7 @@ a{color:inherit;text-decoration:none}
               <path d="M142 98h-36v10l-14-14 14-14v10h36z" fill="#c96335" transform="translate(0 6)"/>
             </svg>
           </div>
-          <a class="btn-link2service" href="#">HubSpotとkintoneの連携に関するご相談は、お気軽にお問い合わせください。</a>
+          <a class="btn-link2service" href="https://d-moment.co.jp/consul-form" target="_blank" rel="noopener"><span>HubSpotとkintoneの連携に関するご相談は、</span><span>お気軽にお問い合わせください。</span></a>
         </div>
       </div>
     </div>
